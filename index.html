@@ -102,6 +102,15 @@
 .vit .senti .foto img.f{object-position:50% 88%}
 .vit .foto-topo img:not(.selo){object-position:50% 82%!important}
 @media (max-width:819px){.vit .foto-topo img:not(.selo){aspect-ratio:4/4.4!important;height:auto!important}}
+/* topo limpo (02/12): uma imagem só, centrada no amarelo da marca, selos no vazio de cima, botões embaixo */
+.vit .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.vit .hero1{background:var(--ama);position:relative;overflow:hidden;padding:0 0 70px;text-align:center}
+.vit .palco1{position:relative;display:inline-block;max-width:100%}
+.vit .palco1 .foto{display:block;height:min(72vh,800px);width:auto;max-width:100%}
+.vit .hero1 img.s1{width:clamp(110px,30%,220px);left:2%;top:6%;transform:rotate(-6deg)}
+.vit .hero1 img.s2{width:clamp(86px,22%,160px);right:3%;top:8%;transform:rotate(7deg);filter:drop-shadow(3px 4px 0 rgba(20,33,61,.25))}
+.vit .ctas1{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px;position:relative;z-index:2}
+@media (max-width:819px){.vit .palco1{display:block}.vit .palco1 .foto{width:100%;height:auto;aspect-ratio:4/4.8;object-fit:cover;object-position:50% 80%}}
 .vit .breve .s4{position:relative;display:block;width:clamp(120px,30vw,170px);transform:rotate(-7deg);margin:0 0 6px -6px}
 .vit .trilho{display:flex;gap:10px;overflow-x:auto;margin:18px -16px 0;padding:0 16px 8px;scrollbar-width:none}
 .vit .mini{flex:0 0 auto;border:2px solid var(--navy);border-radius:999px;padding:10px 16px;font-weight:800;font-size:14px;display:flex;gap:10px;align-items:center;background:var(--papel)}
@@ -253,24 +262,16 @@
 <span class="pilula mono cheia"><i></i>Abierto</span>
 </div></header>
 
-<section class="topo"><div class="wrap">
-<div class="txt">
-<span class="kicker mono">Empanadas argentinas · Rio Branco</span>
-<h1 class="anton"><span>Dale</span><span class="out">una</span><span>empanada</span></h1>
-<p class="sub">Na Miguel Tostes 997, ao lado da Muzza. Recién horneadas. De segunda a sábado.</p>
-<div class="ctas">
-<a class="btn navy" href="#sabores">Ver sabores</a>
-<a class="btn branco" href="https://muzzapizzaria.saipos.com/" rel="noopener">Pedir agora</a>
-</div>
-<img class="diva-topo" src="img/saludo-sf.svg" alt="">
-</div>
-<div class="foto-topo">
-<img src="img/foto-jamon-estira.webp" alt="Mãos abrindo uma empanada de jamón y queso, com o queijo esticando" width="1024" height="1536">
+<section class="hero1">
+<h1 class="sr">Muzza Empanadas · empanadas argentinas na Miguel Tostes 997</h1>
+<div class="palco1">
+<img class="foto" src="img/foto-jamon-estira.webp" alt="Mãos abrindo uma empanada de jamón y queso, com o queijo esticando" width="1024" height="1536">
 <img class="selo s1" src="img/selo-carimbo-diva-navy.webp" alt="Carimbo: Diva faz así · Las originales argentinas · Miguel Tostes 997" width="440" height="439">
 <img class="selo s2" src="img/selo-moeda-pioneras.webp" alt="Selo: Pioneras de POA" width="440" height="439">
-<svg class="onda" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C60 4 110 40 170 24 S290 2 340 20 S390 30 400 18 V46 H0Z" fill="#14213D"/></svg>
 </div>
-</div></section>
+<div class="ctas1"><a class="btn navy" href="#sabores">Ver sabores</a><a class="btn branco" href="https://muzzapizzaria.saipos.com/" rel="noopener">Pedir agora</a></div>
+<svg class="onda" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C60 4 110 40 170 24 S290 2 340 20 S390 30 400 18 V46 H0Z" fill="#14213D"/></svg>
+</section>
 
 <div class="faixa anton" aria-hidden="true"><div><span><b>Delivery 18h–23h</b><b class="e">✦</b></span><span><b>Recién horneadas</b><b class="e">✦</b></span><span><b>13 sabores</b><b class="e">✦</b></span><span><b>Miguel Tostes 997</b><b class="e">✦</b></span><span><b>Delivery 18h–23h</b><b class="e">✦</b></span><span><b>Recién horneadas</b><b class="e">✦</b></span><span><b>13 sabores</b><b class="e">✦</b></span><span><b>Miguel Tostes 997</b><b class="e">✦</b></span></div></div>
 
