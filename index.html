@@ -94,6 +94,15 @@
 .vit .senti .foto{position:relative}
 .vit .senti .foto img.f{border-radius:24px;border:2px solid var(--navy);width:100%;aspect-ratio:4/4.6;object-fit:cover}
 .vit .senti .diva{position:absolute;left:-10px;bottom:-26px;width:130px;transform:rotate(-8deg)}
+/* selos do kit 02/12 (estudo @sabordeluna): pequenos, inclinações diferentes, encostando/invadindo a foto */
+.vit img.selo{position:absolute;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;pointer-events:none;z-index:3}
+.vit .foto-topo img.s1{width:clamp(120px,24%,210px);left:4%;top:5%;transform:rotate(-6deg)}
+.vit .foto-topo img.s2{width:clamp(92px,17%,150px);right:5%;top:7%;transform:rotate(7deg);filter:drop-shadow(3px 4px 0 rgba(20,33,61,.25))}
+.vit .senti img.s3{width:clamp(150px,38%,250px);left:6%;top:6%;transform:rotate(-6deg);z-index:6}
+.vit .senti .foto img.f{object-position:50% 88%}
+.vit .foto-topo img:not(.selo){object-position:50% 82%!important}
+@media (max-width:819px){.vit .foto-topo img:not(.selo){aspect-ratio:4/4.4!important;height:auto!important}}
+.vit .breve .s4{position:relative;display:block;width:clamp(120px,30vw,170px);transform:rotate(-7deg);margin:0 0 6px -6px}
 .vit .trilho{display:flex;gap:10px;overflow-x:auto;margin:18px -16px 0;padding:0 16px 8px;scrollbar-width:none}
 .vit .mini{flex:0 0 auto;border:2px solid var(--navy);border-radius:999px;padding:10px 16px;font-weight:800;font-size:14px;display:flex;gap:10px;align-items:center;background:var(--papel)}
 .vit .mini b{font-family:Anton,Impact;font-weight:400;font-size:17px}
@@ -256,7 +265,9 @@
 <img class="diva-topo" src="img/saludo-sf.svg" alt="">
 </div>
 <div class="foto-topo">
-<img src="img/hero.jpg" alt="Mão puxando o queijo de uma empanada de jamón y queso" width="900" height="760">
+<img src="img/foto-jamon-estira.webp" alt="Mãos abrindo uma empanada de jamón y queso, com o queijo esticando" width="1024" height="1536">
+<img class="selo s1" src="img/selo-carimbo-diva-navy.webp" alt="Carimbo: Diva faz así · Las originales argentinas · Miguel Tostes 997" width="440" height="439">
+<img class="selo s2" src="img/selo-moeda-pioneras.webp" alt="Selo: Pioneras de POA" width="440" height="439">
 <svg class="onda" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C60 4 110 40 170 24 S290 2 340 20 S390 30 400 18 V46 H0Z" fill="#14213D"/></svg>
 </div>
 </div></section>
@@ -286,7 +297,8 @@
 <a class="btn navy" href="#onde">Dónde estamos</a>
 </div>
 <div class="foto">
-<img class="f" src="img/mordida.jpg" alt="Empanada de jamón y queso no prato, com o queijo escorrendo" loading="lazy">
+<img class="f" src="img/foto-vacio-abre.webp" alt="Mãos abrindo uma empanada de vacío com provolone" loading="lazy">
+<img class="selo s3" src="img/selo-visto-bsas-poa-amarelo.webp" alt="Carimbo: Buenos Aires para Porto Alegre · Pioneras de POA" loading="lazy" width="440" height="274">
 <img class="diva" src="img/apontando-sf.svg" alt="">
 </div>
 </div>
@@ -303,6 +315,7 @@
 <section class="breve" id="onde"><div class="wrap">
 <div>
 <span class="etiqueta">Vení</span>
+<img class="selo s4" src="img/selo-carimbo-originales-amarelo.webp" alt="Carimbo: Muzza Empanadas · Originales argentinas" loading="lazy" width="440" height="439">
 <h2 class="anton" style="margin-top:12px">Estamos<span class="out">abiertos</span></h2>
 <p>A janelinha da Muzza Empanadas fica ao lado da Muzza Argentina. Passa pra buscar ou pede no delivery.</p>
 <div class="dados mono2">
