@@ -253,21 +253,24 @@
 .vit .breve .mapa{margin-top:26px;border:2px solid var(--ama);border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:#22325a}
 .vit .breve .mapa iframe{width:100%;height:100%;border:0;display:block}
 @media (min-width:820px){.vit .breve .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.vit .breve .mapa{margin-top:0}}
-/* promos do menu impresso (10/12/26): só no local, não são item do delivery */
+/* promos do menu impresso (10/12/26): mesmo ticket do papel; só no local, não são item do delivery */
 .vit .promos-local{display:grid;gap:16px}
-.vit .promo-l{background:var(--ama);border:2px solid var(--navy);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:42% 1fr;color:var(--navy)}
-.vit .promo-l .fotos{position:relative;min-height:210px}
+.vit .promo-l{background:var(--ama);padding:8px;color:var(--navy)}
+.vit .moldura{--c:14px;position:relative;height:100%;background:var(--navy);clip-path:polygon(var(--c) 0, calc(100% - var(--c)) 0, calc(100% - var(--c)) var(--c), 100% var(--c), 100% calc(100% - var(--c)), calc(100% - var(--c)) calc(100% - var(--c)), calc(100% - var(--c)) 100%, var(--c) 100%, var(--c) calc(100% - var(--c)), 0 calc(100% - var(--c)), 0 var(--c), var(--c) var(--c));display:grid;grid-template-columns:1fr 40%;min-height:250px}
+.vit .moldura::before{content:"";position:absolute;inset:3px;background:var(--ama);clip-path:polygon(var(--c) 0, calc(100% - var(--c)) 0, calc(100% - var(--c)) var(--c), 100% var(--c), 100% calc(100% - var(--c)), calc(100% - var(--c)) calc(100% - var(--c)), calc(100% - var(--c)) 100%, var(--c) 100%, var(--c) calc(100% - var(--c)), 0 calc(100% - var(--c)), 0 var(--c), var(--c) var(--c))}
+.vit .promo-l .txt{position:relative;padding:24px 0 22px 22px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.vit .promo-l .mono{font-size:11px;letter-spacing:.04em}
+.vit .promo-l h3{font-size:clamp(34px,9.4vw,46px);line-height:1.02;margin:0}
+.vit .promo-l .preco-grande{font-size:clamp(72px,20vw,92px);line-height:1}
+.vit .promo-l .preco-grande sup{font-size:24px}
+.vit .promo-l p{font-weight:800;font-size:15px;line-height:1.3;margin:0}
+.vit .promo-l small{font-weight:700;font-size:12px;margin-top:auto}
+.vit .promo-l .fotos{position:relative}
 .vit .promo-l .fotos img{position:absolute;object-fit:contain}
-.vit .promo-l .e1{width:70%;left:4%;top:12%}.vit .promo-l .e2{width:70%;left:10%;bottom:10%}
-.vit .promo-l .garrafa{height:auto;max-height:70%;width:26%;right:3%;bottom:8%}
-.vit .promo-l .diva-b{inset:6%;width:88%;height:88%}
-.vit .promo-l .txt{padding:18px 16px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
-.vit .promo-l .mono{font-size:11px}
-.vit .promo-l h3{font-size:32px;line-height:1.05;margin:0}
-.vit .promo-l p{font-weight:700;font-size:15px;margin:0}
-.vit .promo-l small{font-weight:700;font-size:12px}
-.vit .promo-l .preco-grande{margin-top:auto}
-@media (min-width:820px){.vit .promos-local{grid-template-columns:1fr 1fr}}
+.vit .promo-l .e1{width:84%;left:-4%;top:12%}.vit .promo-l .e2{width:84%;left:-2%;bottom:12%}
+.vit .promo-l .garrafa{height:auto;max-height:80%;width:32%;right:7%;bottom:10%}
+.vit .promo-l .diva-b{inset:5% 4% 5% -8%;width:104%;height:90%}
+@media (min-width:820px){.vit .promos-local{grid-template-columns:1fr 1fr}.vit .promo-l h3{font-size:46px}.vit .promo-l .preco-grande{font-size:92px}}
 </style>
 </head><body style="margin:0">
 <div class="vit">
@@ -294,8 +297,8 @@
 <section class="secao" id="promos">
 <div class="titulo"><h2 class="anton">En el<br>local</h2><span class="n mono">Miguel Tostes 997</span></div>
 <div class="promos-local">
-<article class="promo-l"><div class="fotos"><img class="e1" src="img/carne.webp" alt=""><img class="e2" src="img/humita.webp" alt=""><img class="garrafa" src="img/coca-cola.webp" alt=""></div><div class="txt"><span class="mono">Solo almuerzo · en el local</span><h3 class="anton">Combo almuerzo</h3><p>2 empanadas* + salada + bebida (refri o água).</p><small>*Consulte sabores.</small><div class="preco-grande"><sup>R$</sup>38</div></div></article>
-<article class="promo-l"><div class="fotos"><img class="diva-b" src="img/diva-brinde.svg" alt=""></div><div class="txt"><span class="mono">Lunes a viernes · 18h a 20h</span><h3 class="anton">Happy hour</h3><p>1 chopp + 2 empanadas clásicas o vegana.</p><small>¡Salud! Só no local, para maiores de 18.</small><div class="preco-grande"><sup>R$</sup>35</div></div></article>
+<article class="promo-l"><div class="moldura"><div class="txt"><span class="mono">Solo almuerzo · en el local</span><h3 class="anton">Combo almuerzo</h3><div class="preco-grande"><sup>R$</sup>38</div><p>2 empanadas* + salada + bebida (refri o água)</p><small>*Consulte sabores.</small></div><div class="fotos"><img class="e1" src="img/carne.webp" alt=""><img class="e2" src="img/humita.webp" alt=""><img class="garrafa" src="img/coca-cola.webp" alt=""></div></div></article>
+<article class="promo-l"><div class="moldura"><div class="txt"><span class="mono">Lunes a viernes · 18h a 20h</span><h3 class="anton">Happy hour</h3><div class="preco-grande"><sup>R$</sup>35</div><p>1 chopp + 2 empanadas clásicas o vegana</p><small>¡Salud! Diva faz así. Só no local, +18.</small></div><div class="fotos"><img class="diva-b" src="img/diva-brinde.svg" alt="Diva brindando com um chopp"></div></div></article>
 </div>
 </section>
 <section class="secao" id="combos">
