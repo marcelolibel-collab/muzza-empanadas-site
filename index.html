@@ -253,6 +253,21 @@
 .vit .breve .mapa{margin-top:26px;border:2px solid var(--ama);border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:#22325a}
 .vit .breve .mapa iframe{width:100%;height:100%;border:0;display:block}
 @media (min-width:820px){.vit .breve .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.vit .breve .mapa{margin-top:0}}
+/* promos do menu impresso (10/12/26): só no local, não são item do delivery */
+.vit .promos-local{display:grid;gap:16px}
+.vit .promo-l{background:var(--ama);border:2px solid var(--navy);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:42% 1fr;color:var(--navy)}
+.vit .promo-l .fotos{position:relative;min-height:210px}
+.vit .promo-l .fotos img{position:absolute;object-fit:contain}
+.vit .promo-l .e1{width:70%;left:4%;top:12%}.vit .promo-l .e2{width:70%;left:10%;bottom:10%}
+.vit .promo-l .garrafa{height:auto;max-height:70%;width:26%;right:3%;bottom:8%}
+.vit .promo-l .diva-b{inset:6%;width:88%;height:88%}
+.vit .promo-l .txt{padding:18px 16px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.vit .promo-l .mono{font-size:11px}
+.vit .promo-l h3{font-size:32px;line-height:1.05;margin:0}
+.vit .promo-l p{font-weight:700;font-size:15px;margin:0}
+.vit .promo-l small{font-weight:700;font-size:12px}
+.vit .promo-l .preco-grande{margin-top:auto}
+@media (min-width:820px){.vit .promos-local{grid-template-columns:1fr 1fr}}
 </style>
 </head><body style="margin:0">
 <div class="vit">
@@ -276,6 +291,13 @@
 <div class="faixa anton" aria-hidden="true"><div><span><b>Delivery 18h–23h</b><b class="e">✦</b></span><span><b>Recién horneadas</b><b class="e">✦</b></span><span><b>13 sabores</b><b class="e">✦</b></span><span><b>Miguel Tostes 997</b><b class="e">✦</b></span><span><b>Delivery 18h–23h</b><b class="e">✦</b></span><span><b>Recién horneadas</b><b class="e">✦</b></span><span><b>13 sabores</b><b class="e">✦</b></span><span><b>Miguel Tostes 997</b><b class="e">✦</b></span></div></div>
 
 <main class="wrap">
+<section class="secao" id="promos">
+<div class="titulo"><h2 class="anton">En el<br>local</h2><span class="n mono">Miguel Tostes 997</span></div>
+<div class="promos-local">
+<article class="promo-l"><div class="fotos"><img class="e1" src="img/carne.webp" alt=""><img class="e2" src="img/humita.webp" alt=""><img class="garrafa" src="img/coca-cola.webp" alt=""></div><div class="txt"><span class="mono">Solo almuerzo · en el local</span><h3 class="anton">Combo almuerzo</h3><p>2 empanadas* + salada + bebida (refri o água).</p><small>*Consulte sabores.</small><div class="preco-grande"><sup>R$</sup>38</div></div></article>
+<article class="promo-l"><div class="fotos"><img class="diva-b" src="img/diva-brinde.svg" alt=""></div><div class="txt"><span class="mono">Lunes a viernes · 18h a 20h</span><h3 class="anton">Happy hour</h3><p>1 chopp + 2 empanadas clásicas o vegana.</p><small>¡Salud! Só no local, para maiores de 18.</small><div class="preco-grande"><sup>R$</sup>35</div></div></article>
+</div>
+</section>
 <section class="secao" id="combos">
 <span class="etiqueta">La posta</span>
 <div class="titulo"><h2 class="anton">Combos<br>para comer</h2><span class="n mono">4 combos</span></div>
