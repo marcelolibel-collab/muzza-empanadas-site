@@ -1,0 +1,30 @@
+/* Sacola do muzzaempanadas.com.br (18/12/26). Só aparece quando o servidor diz que os pedidos estão ligados. */
+.vit .mais{position:absolute;right:10px;top:10px;z-index:3;width:46px;height:46px;border-radius:50%;border:2px solid var(--navy);background:var(--ama);color:var(--navy);font:800 26px/1 Manrope,sans-serif;cursor:pointer;box-shadow:2px 2px 0 var(--navy)}
+.vit .mais:active{transform:translate(2px,2px);box-shadow:none}
+.vit .card.agotado .palco{opacity:.4}.vit .card .tag-ago{position:absolute;left:10px;top:10px;z-index:3;background:var(--navy);color:#fff;border-radius:999px;padding:5px 10px;font-size:10px}
+.vit .barra-sacola{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;max-width:520px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;background:var(--navy);color:var(--ama);border:2px solid var(--ama);border-radius:999px;padding:14px 24px;font:400 20px Anton,sans-serif;text-transform:uppercase;cursor:pointer}
+.vit .barra-sacola[hidden]{display:none}
+.vit dialog.folha{border:2px solid var(--navy);border-radius:22px 22px 0 0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:92dvh;color:var(--navy);background:#fff;overflow:auto}
+.vit dialog.folha::backdrop{background:rgba(20,33,61,.6)}
+.vit .folha button,.vit .mais{text-align:center;padding:0}
+.vit .folha .cab{position:sticky;top:0;z-index:2;background:var(--ama);border-bottom:2px solid var(--navy);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.vit .folha .cab h2{font-size:28px;line-height:1.1;margin:0}
+.vit .folha .x{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--navy);background:#fff;font:800 20px/1 Manrope;cursor:pointer;color:var(--navy)}
+.vit .folha .corpo{padding:16px 18px 24px;display:grid;gap:14px}
+.vit .folha h3{font-size:21px;margin:8px 0 0;display:flex;justify-content:space-between;gap:10px;line-height:1.15}
+.vit .li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #d9dce4;padding:8px 0;font-weight:700}
+.vit .li small{display:block;font-weight:400;font-size:13px;line-height:1.35;margin-top:2px}
+.vit .li .dir{display:flex;align-items:center;gap:8px;flex:none}
+.vit .qt{width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);background:#fff;font:800 20px/1 Manrope;color:var(--navy);cursor:pointer}
+.vit .qt:disabled{opacity:.3}.vit .li b.n{min-width:20px;text-align:center}
+.vit .folha label{display:grid;gap:5px;font-weight:700;font-size:14px}
+.vit .folha input[type=text],.vit .folha input[type=tel]{width:100%;font:400 16px Manrope;border:2px solid var(--navy);border-radius:12px;padding:12px;color:var(--navy);background:#fff}
+.vit .ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px}
+.vit .ops button{font:800 15px Manrope;border:2px solid var(--navy);border-radius:12px;min-height:48px;background:#fff;color:var(--navy);cursor:pointer}
+.vit .ops button[aria-pressed=true]{background:var(--navy);color:var(--ama)}
+.vit .tot{display:flex;justify-content:space-between;font:400 28px Anton,sans-serif}
+.vit .folha .btn{width:100%;text-align:center;font-size:22px;padding:14px!important}.vit .folha .btn:disabled{opacity:.4;cursor:default}
+.vit .aviso{font-weight:700;border:2px solid var(--navy);background:var(--creme);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
+.vit .erro{font-weight:700;border:2px solid #B3261E;color:#B3261E;border-radius:12px;padding:10px 12px;font-size:14px}
+.vit .numero{font:400 100px/1.1 Anton,sans-serif;text-align:center}
+.vit .folha :focus-visible,.vit .mais:focus-visible,.vit .barra-sacola:focus-visible{outline:3px solid var(--rojo);outline-offset:2px}
